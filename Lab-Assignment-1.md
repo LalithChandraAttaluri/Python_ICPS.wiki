@@ -165,6 +165,9 @@ Based on the below curve it can be interpreted that K=5 will be ideal value.
 
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_1/Documentation/Ques8_output_3.PNG)
 
+# Video Link:
+https://www.youtube.com/watch?v=4xeQhQAf3Ks
+
 
 
 
