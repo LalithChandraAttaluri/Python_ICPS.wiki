@@ -48,3 +48,41 @@ Please find the output below.
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/2b_epoch_output.PNG)
 
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/2b_graph_output.PNG)
+
+## Task 3:
+We are asked to implement the classification of images with the help of CNN model on Monkey images data set in Kaggle.
+### Approach:
+Initially we have imported the dataset and we have resized the data. Then we have created the hidden layers in our moden and then compiled it. Finally we have made model fit to calculate the loss and accuracy. Please find the code snippet below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/3_code.PNG)
+
+Please find the output below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/3_output.PNG)
+
+## Task 4:
+We are asked to implement text classification using CNN model on movie reviews dataset.
+
+### Approach:
+Initially we have done word embedding for phrases. Then we have built CNN model and done model fitting. Finally we have plotted the loss of our data. Please find the code snippet below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_code.PNG)
+
+Please find the output below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_epoch_output.PNG)
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_graph_output.PNG)
+
+## Task 5:
+We are asked to implement text classification using CNN model on movie reviews dataset.
+### Algorithm:
+Initially we have done word embedding for phrases. Then we have built LTSM model and done model fitting. Finally we have plotted the loss of our data. Please find the code snippet below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_code.PNG)
+
+Please find the output below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_epoch_output.PNG)
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_graph_output.PNG)
