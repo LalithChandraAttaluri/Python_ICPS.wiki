@@ -75,7 +75,7 @@ Please find the output below.
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_graph_output.PNG)
 
 ## Task 5:
-We are asked to implement text classification using CNN model on movie reviews dataset.
+We are asked to implement text classification using LTSM model on movie reviews dataset.
 ### Algorithm:
 Initially we have done word embedding for phrases. Then we have built LTSM model and done model fitting. Finally we have plotted the loss of our data. Please find the code snippet below.
 
@@ -86,3 +86,19 @@ Please find the output below.
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_epoch_output.PNG)
 
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_graph_output.PNG)
+
+##Task 6:
+We are asked to compare the results of CNN model and LTSM model.
+### Results of CNN model:
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_epoch_output.PNG)
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/4_graph_output.PNG)
+
+### Results of LTSM model:
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_epoch_output.PNG)
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_graph_output.PNG)
+
+We can observed that LTSM model performs better than CNN model. The accuracy of LTSM model(64.3%) is high compared to CNN model(55.9%) and also loss for CNN is high compared to CNN model.
