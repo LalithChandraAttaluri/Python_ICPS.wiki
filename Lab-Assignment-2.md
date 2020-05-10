@@ -87,7 +87,7 @@ Please find the output below.
 
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_graph_output.PNG)
 
-##Task 6:
+## Task 6:
 We are asked to compare the results of CNN model and LTSM model.
 ### Results of CNN model:
 
