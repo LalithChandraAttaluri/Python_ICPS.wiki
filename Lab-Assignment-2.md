@@ -102,3 +102,14 @@ We are asked to compare the results of CNN model and LTSM model.
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/5_graph_output.PNG)
 
 We can observed that LTSM model performs better than CNN model. The accuracy of LTSM model(64.3%) is high compared to CNN model(55.9%) and also loss for CNN is high compared to CNN model.
+
+## Task 7:
+We are asked to apply autoencoders on MNIST dataset and to display the encoded and decoded images of respective dataset.
+### Algorithm:
+Initially we have defined the dimensions for input, encoder and decoder and then used the model to map input for reconstruction. We have created the decoder layer and compiled the model on our training data. We have introduced the noise into our model and reconstructed the images and finally displayed loss and accuracy. Please find the code snippet below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/6_code.PNG) 
+
+Please find the output below.
+
+![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/6_output.PNG)
