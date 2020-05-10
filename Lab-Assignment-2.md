@@ -113,3 +113,5 @@ Initially we have defined the dimensions for input, encoder and decoder and then
 Please find the output below.
 
 ![](https://github.com/LalithChandraAttaluri/Python_ICPS/blob/master/Lab_2/Documentation/6_output.PNG)
+
+## Video Link: https://youtu.be/gLjJ-NoGT4Q
